@@ -1,5 +1,7 @@
 package com.nishakar.entity;
 
+import com.nishakar.enums.Gender;
+import com.nishakar.enums.UserType;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -28,11 +30,15 @@ public class Users implements Serializable {
 
     private String password;
 
+    @Enumerated(EnumType.STRING)
+    private UserType userType;
+
     private String name;
 
     private String age;
 
-    private String gender;
+    @Enumerated(EnumType.STRING)
+    private Gender gender;
 
     private String phone;
 

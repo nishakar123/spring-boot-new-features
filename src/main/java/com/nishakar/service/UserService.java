@@ -38,4 +38,30 @@ public class UserService {
         final Optional<List<Users>> user = userRepository.findByEmail(email);
         return user.orElseThrow(() -> new RuntimeException("User not found with email: " + email));
     }
+
+    public List<Users> findAll() {
+        log.info("UserService -> findAll !");
+        return userRepository.findAll();
+    }
+
+    public Users updateUser(Integer id,Users user) {
+        log.info("UserService -> updateUser !");
+        final Users usr = userRepository.findById(id).orElseThrow(() -> new RuntimeException("User not found with id : " + user.getId()));
+        usr.setUsername(user.getUsername());
+        usr.setPassword(user.getPassword());
+        usr.setUserType(user.getUserType());
+        usr.setName(user.getName());
+        usr.setAge(user.getAge());
+        usr.setGender(user.getGender());
+        usr.setPhone(user.getPhone());
+        usr.setEmail(user.getEmail());
+        usr.setAddress(user.getAddress());
+        return userRepository.save(usr);
+    }
+
+    public void deleteUser(Integer id) {
+        log.info("UserService -> deleteUser !");
+        userRepository.deleteById(id);
+    }
+
 }

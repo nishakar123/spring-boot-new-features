@@ -11,11 +11,11 @@ import java.util.List;
 @Mapper(componentModel = "spring")
 public interface UserMapper {
 
-    Users mapFromUserDTOtoUsers(UserRecords userRecords);
+    Users userRecordToUser(UserRecords userRecords);
 
-    UserRecords userToUserDTO(Users users);
+    UserRecords userToUserRecord(Users users);
 
-    List<Users> mapFromUserDTOtoUsers(List<UserRecords> userRecords);
+    List<Users> userRecordsToUsers(List<UserRecords> userRecords);
 
-    List<UserRecords> usersToUserDTOs(List<Users> users);
+    List<UserRecords> usersToUserRecords(List<Users> users);
 }

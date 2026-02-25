@@ -65,7 +65,7 @@
 		</dependency>
 		<dependency>
 			<groupId>org.springdoc</groupId>
-			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId> <!--http://localhost:8080/api/spring-boot-new-features/v1/swagger-ui/index.html-->
+			<artifactId>springdoc-openapi-starter-webmvc-ui</artifactId> <!--http://localhost:8080/api/spring-boot-new-features/swagger-ui/index.html-->
 			<version>3.0.1</version>
 			<scope>compile</scope>
 		</dependency>
