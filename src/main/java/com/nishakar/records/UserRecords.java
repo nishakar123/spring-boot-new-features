@@ -13,5 +13,6 @@ public record UserRecords(
     Gender gender,
     String phone,
     String email,
-    String address)
+    String address,
+    Boolean isActive)
 {}

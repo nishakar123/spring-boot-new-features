@@ -56,6 +56,7 @@ public class UserService {
         usr.setPhone(user.getPhone());
         usr.setEmail(user.getEmail());
         usr.setAddress(user.getAddress());
+        usr.setIsActive(user.getIsActive());
         return userRepository.save(usr);
     }
 

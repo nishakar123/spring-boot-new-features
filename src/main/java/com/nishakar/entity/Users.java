@@ -45,4 +45,6 @@ public class Users implements Serializable {
     private String email;
 
     private String address;
+
+    private Boolean isActive;
 }
